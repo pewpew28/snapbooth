@@ -1,0 +1,87 @@
+import type { FrameConfig, FilterConfig, ThemeConfig, BgConfig } from './types';
+
+export const FRAMES: FrameConfig[] = [
+  { id: 'strip4',    label: 'Strip 4',    slots: 4, aspect: '3/4' },
+  { id: 'strip3',    label: 'Strip 3',    slots: 3, aspect: '3/4' },
+  { id: 'strip2',    label: 'Strip 2',    slots: 2, aspect: '3/4' },
+  { id: 'grid4',     label: 'Grid 2×2',  slots: 4, aspect: '1/1' },
+  { id: 'grid6',     label: 'Grid 2×3',  slots: 6, aspect: '1/1' },
+  { id: 'diptych',   label: 'Diptych',   slots: 2, aspect: '4/5' },
+  { id: 'triptych',  label: 'Triptych',  slots: 3, aspect: '4/5' },
+  { id: 'polaroid',  label: 'Polaroid',  slots: 1, aspect: '1/1' },
+  { id: 'widescreen',label: 'Widescreen',slots: 1, aspect: '16/9' },
+  { id: 'filmroll',  label: 'Film Roll', slots: 4, aspect: '3/4' },
+  { id: 'bigsmall',  label: 'Big+Small', slots: 3, aspect: '3/4' },
+  { id: 'mosaic',    label: 'Mosaic',    slots: 3, aspect: '1/1' },
+  { id: 'scrapbook', label: 'Scrapbook', slots: 3, aspect: '3/4' },
+  { id: 'instax',    label: 'Instax',    slots: 3, aspect: '1/1' },
+  { id: 'diagonal',  label: 'Diagonal',  slots: 4, aspect: '3/4' },
+  { id: 'magazine',  label: 'Magazine',  slots: 3, aspect: '4/5' },
+  { id: 'bento',     label: 'Bento',     slots: 4, aspect: '1/1' },
+  { id: 'heart',     label: 'Heart 💖',  slots: 4, aspect: '1/1' },
+];
+
+export const FILTERS: FilterConfig[] = [
+  { id: 'normal',   label: 'Normal',   css: 'none',                                                       preview: '🌈' },
+  { id: 'bw',       label: 'B&W',      css: 'grayscale(1)',                                                preview: '⬛' },
+  { id: 'sepia',    label: 'Sepia',    css: 'sepia(0.8)',                                                  preview: '🟫' },
+  { id: 'vivid',    label: 'Vivid',    css: 'saturate(1.8) contrast(1.1)',                                 preview: '🌟' },
+  { id: 'cool',     label: 'Cool',     css: 'hue-rotate(30deg) saturate(1.2)',                             preview: '🔵' },
+  { id: 'warm',     label: 'Warm',     css: 'sepia(0.3) saturate(1.4) brightness(1.05)',                   preview: '🟠' },
+  { id: 'fade',     label: 'Fade',     css: 'opacity(0.85) brightness(1.1) saturate(0.8)',                 preview: '🌫️' },
+  { id: 'dramatic', label: 'Dramatic', css: 'contrast(1.4) brightness(0.9) saturate(1.2)',                 preview: '🎭' },
+  { id: 'lomo',     label: 'Lomo',     css: 'saturate(1.5) contrast(1.3) brightness(0.9)',                 preview: '🎞️' },
+  { id: 'dreamy',   label: 'Dreamy',   css: 'brightness(1.1) saturate(0.9) blur(0.3px)',                   preview: '💭' },
+  { id: 'golden',   label: 'Golden',   css: 'sepia(0.5) saturate(1.3) brightness(1.1) hue-rotate(-10deg)', preview: '✨' },
+  { id: 'noir',     label: 'Noir',     css: 'grayscale(1) contrast(1.5) brightness(0.85)',                 preview: '🖤' },
+];
+
+export const THEMES: ThemeConfig[] = [
+  { id: 'white',       label: 'Pure White',   card: '#ffffff',                                         border: '#e5e7eb', text: '#1f2937', accent: '#8b5cf6', grad: 'linear-gradient(135deg,#f3f0ff,#fff)' },
+  { id: 'black',       label: 'Matte Black',  card: '#1a1a2e',                                         border: '#374151', text: '#f9fafb', accent: '#a78bfa', grad: 'linear-gradient(135deg,#1a1a2e,#16213e)' },
+  { id: 'pink',        label: 'Barbie Pink',  card: '#fce7f3',                                         border: '#f9a8d4', text: '#831843', accent: '#ec4899', grad: 'linear-gradient(135deg,#fce7f3,#fdf2f8)' },
+  { id: 'lavender',    label: 'Lavender',     card: '#ede9fe',                                         border: '#c4b5fd', text: '#4c1d95', accent: '#8b5cf6', grad: 'linear-gradient(135deg,#ede9fe,#f5f3ff)' },
+  { id: 'mint',        label: 'Mint Fresh',   card: '#d1fae5',                                         border: '#6ee7b7', text: '#064e3b', accent: '#10b981', grad: 'linear-gradient(135deg,#d1fae5,#ecfdf5)' },
+  { id: 'peach',       label: 'Peach',        card: '#fff7ed',                                         border: '#fdba74', text: '#7c2d12', accent: '#f97316', grad: 'linear-gradient(135deg,#fff7ed,#fffbeb)' },
+  { id: 'sky',         label: 'Sky Blue',     card: '#e0f2fe',                                         border: '#7dd3fc', text: '#0c4a6e', accent: '#0ea5e9', grad: 'linear-gradient(135deg,#e0f2fe,#f0f9ff)' },
+  { id: 'gold',        label: 'Gold Luxe',    card: '#fefce8',                                         border: '#fde047', text: '#713f12', accent: '#eab308', grad: 'linear-gradient(135deg,#fefce8,#fef9c3)' },
+  { id: 'rose',        label: 'Rose Gold',    card: '#fff1f2',                                         border: '#fda4af', text: '#881337', accent: '#f43f5e', grad: 'linear-gradient(135deg,#fff1f2,#fce7eb)' },
+  { id: 'forest',      label: 'Forest',       card: '#f0fdf4',                                         border: '#86efac', text: '#14532d', accent: '#22c55e', grad: 'linear-gradient(135deg,#f0fdf4,#dcfce7)' },
+  { id: 'denim',       label: 'Denim',        card: '#eff6ff',                                         border: '#93c5fd', text: '#1e3a8a', accent: '#3b82f6', grad: 'linear-gradient(135deg,#eff6ff,#dbeafe)' },
+  { id: 'sunset',      label: 'Sunset',       card: '#fff7ed',                                         border: '#fb923c', text: '#7c2d12', accent: '#ef4444', grad: 'linear-gradient(135deg,#fff7ed,#fef2f2)' },
+  { id: 'holographic', label: 'Holo ✨',      card: 'linear-gradient(135deg,#fce7f3,#ede9fe,#dbeafe)', border: '#c4b5fd', text: '#4c1d95', accent: '#8b5cf6', grad: 'linear-gradient(135deg,#fdf4ff,#ede9fe)' },
+  { id: 'bubblegum',   label: 'Bubblegum',    card: '#fdf2f8',                                         border: '#f0abfc', text: '#701a75', accent: '#d946ef', grad: 'linear-gradient(135deg,#fdf2f8,#fdf4ff)' },
+  { id: 'matcha',      label: 'Matcha',       card: '#f7fee7',                                         border: '#bef264', text: '#365314', accent: '#84cc16', grad: 'linear-gradient(135deg,#f7fee7,#ecfccb)' },
+  { id: 'sakura',      label: 'Sakura 🌸',    card: '#fff0f6',                                         border: '#ffb3c6', text: '#6d1a3e', accent: '#ff4d8d', grad: 'linear-gradient(135deg,#fff0f6,#fff8fb)' },
+];
+
+export const BACKGROUNDS: BgConfig[] = [
+  { id: 'none',      label: 'Polos',      emoji: '⬜' },
+  { id: 'stars',     label: 'Bintang',    emoji: '⭐' },
+  { id: 'bokeh',     label: 'Bokeh',      emoji: '🔮' },
+  { id: 'waves',     label: 'Ombak',      emoji: '🌊' },
+  { id: 'confetti',  label: 'Confetti',   emoji: '🎉' },
+  { id: 'hearts',    label: 'Hearts',     emoji: '💖' },
+  { id: 'grid',      label: 'Grid',       emoji: '⊞' },
+  { id: 'polkadot',  label: 'Polkadot',   emoji: '⚫' },
+  { id: 'bubbles',   label: 'Gelembung',  emoji: '🫧' },
+  { id: 'flowers',   label: 'Bunga',      emoji: '🌸' },
+  { id: 'triangles', label: 'Segitiga',   emoji: '🔺' },
+  { id: 'circuit',   label: 'Circuit',    emoji: '🔌' },
+  { id: 'clouds',    label: 'Awan',       emoji: '☁️' },
+  { id: 'snow',      label: 'Salju',      emoji: '❄️' },
+  { id: 'sparkles',  label: 'Sparkles',   emoji: '✨' },
+  { id: 'doodle',    label: 'Doodle',     emoji: '🎨' },
+  { id: 'aurora',    label: 'Aurora',     emoji: '🌌' },
+  { id: 'neon',      label: 'Neon',       emoji: '💡' },
+  { id: 'galaxy',    label: 'Galaxy',     emoji: '🌠' },
+  { id: 'sunset',    label: 'Sunset Sky', emoji: '🌅' },
+];
+
+export const STICKERS = [
+  '⭐','💫','🌟','✨','🎀','🎊','🎉','🎈',
+  '💖','💕','💗','💓','🌸','🌺','🌼','🌻',
+  '🦋','🐝','🌈','☀️','🌙','⚡','🔥','💎',
+  '👑','🎭','🎪','🎨','🍀','🌿','🍓','🍑',
+  '🤍','🖤','❤️','🧡','💛','💚','💙','💜',
+];
